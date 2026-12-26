@@ -1,6 +1,8 @@
 {
  "updates": 0,
  "started": "2026-12-25 19:54 UTC",
- "errors": {},
- "saved": "2026-12-26 01:08 UTC"
+ "errors": {
+  "getUpdates": "Bad Gateway"
+ },
+ "saved": "2026-12-26 01:23 UTC"
 }
